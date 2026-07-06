@@ -1,0 +1,28 @@
+table{
+ 
+    background:white;
+ 
+}
+ 
+h2{
+ 
+    color:#0d6efd;
+ 
+    font-weight:bold;
+ 
+}
+ 
+.badge{
+ 
+    padding:8px 12px;
+ 
+    font-size:14px;
+ 
+}
+ 
+.btn{
+ 
+    min-width:70px;
+ 
+}
+ 

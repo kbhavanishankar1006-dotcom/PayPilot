@@ -1,0 +1,109 @@
+<app-navbar></app-navbar>
+ 
+<div class="container mt-5">
+
+    <div class="card shadow">
+ 
+        <div class="card-header bg-success text-white">
+ 
+            <h3>Schedule Payment</h3>
+ 
+        </div>
+ 
+        <div class="card-body">
+ 
+            <form
+
+            [formGroup]="scheduleForm"
+
+            (ngSubmit)="schedulePayment()">
+ 
+                <div class="mb-3">
+ 
+                    <label class="form-label">
+
+                        Select Bill
+</label>
+ 
+                    <select
+
+                    class="form-select"
+
+                    formControlName="billName">
+ 
+                        <option value="">Select Bill</option>
+ 
+                        <option
+
+                        *ngFor="let bill of bills"
+
+                        [value]="bill">
+ 
+                            {{bill}}
+ 
+                        </option>
+ 
+                    </select>
+ 
+                </div>
+ 
+                <div class="mb-3">
+ 
+                    <label class="form-label">
+
+                        Payment Date
+</label>
+ 
+                    <input
+
+                    type="date"
+
+                    class="form-control"
+
+                    formControlName="paymentDate">
+ 
+                </div>
+ 
+                <div class="mb-3">
+ 
+                    <label class="form-label">
+
+                        Payment Method
+</label>
+ 
+                    <select
+
+                    class="form-select"
+
+                    formControlName="paymentMethod">
+ 
+                        <option value="">Select Method</option>
+ 
+                        <option>UPI</option>
+ 
+                        <option>Credit Card</option>
+ 
+                        <option>Debit Card</option>
+ 
+                        <option>Net Banking</option>
+ 
+                    </select>
+ 
+                </div>
+ 
+                <button
+
+                class="btn btn-success w-100">
+ 
+                    Schedule Payment
+ 
+                </button>
+ 
+            </form>
+ 
+        </div>
+ 
+    </div>
+ 
+</div>
+ 

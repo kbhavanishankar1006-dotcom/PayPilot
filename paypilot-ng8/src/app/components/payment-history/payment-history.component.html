@@ -1,0 +1,63 @@
+<app-navbar></app-navbar>
+ 
+<div class="container mt-4">
+ 
+    <h2 class="text-center mb-4">
+
+        Payment History
+</h2>
+ 
+    <table class="table table-striped table-bordered">
+ 
+        <thead class="table-primary">
+ 
+            <tr>
+ 
+                <th>Transaction ID</th>
+ 
+                <th>Bill Name</th>
+ 
+                <th>Amount</th>
+ 
+                <th>Payment Method</th>
+ 
+                <th>Payment Date</th>
+ 
+                <th>Status</th>
+ 
+            </tr>
+ 
+        </thead>
+ 
+        <tbody>
+ 
+            <tr *ngFor="let payment of paymentHistory">
+ 
+                <td>{{payment.transactionId}}</td>
+ 
+                <td>{{payment.billName}}</td>
+ 
+                <td>₹ {{payment.amount}}</td>
+ 
+                <td>{{payment.paymentMethod}}</td>
+ 
+                <td>{{payment.paymentDate}}</td>
+ 
+                <td>
+ 
+                    <span class="badge bg-success">
+ 
+                        {{payment.status}}
+ 
+                    </span>
+ 
+                </td>
+ 
+            </tr>
+ 
+        </tbody>
+ 
+    </table>
+ 
+</div>
+ 

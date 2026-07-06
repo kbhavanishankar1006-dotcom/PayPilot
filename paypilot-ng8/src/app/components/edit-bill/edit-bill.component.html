@@ -1,0 +1,98 @@
+<app-navbar></app-navbar>
+ 
+<div class="container mt-5">
+ 
+    <div class="card shadow">
+ 
+        <div class="card-header bg-warning">
+ 
+            <h3>Edit Bill</h3>
+ 
+        </div>
+ 
+        <div class="card-body">
+ 
+            <form [formGroup]="billForm" (ngSubmit)="updateBill()">
+ 
+                <div class="mb-3">
+ 
+                    <label>Bill Name</label>
+ 
+                    <input
+
+                    class="form-control"
+
+                    formControlName="billName">
+ 
+                </div>
+ 
+                <div class="mb-3">
+ 
+                    <label>Amount</label>
+ 
+                    <input
+
+                    type="number"
+
+                    class="form-control"
+
+                    formControlName="amount">
+ 
+                </div>
+ 
+                <div class="mb-3">
+ 
+                    <label>Due Date</label>
+ 
+                    <input
+
+                    type="date"
+
+                    class="form-control"
+
+                    formControlName="dueDate">
+ 
+                </div>
+ 
+                <div class="mb-3">
+ 
+                    <label>Category</label>
+ 
+                    <select
+
+                    class="form-select"
+
+                    formControlName="category">
+ 
+                        <option>Electricity</option>
+ 
+                        <option>Water</option>
+ 
+                        <option>Internet</option>
+ 
+                        <option>Gas</option>
+ 
+                        <option>Mobile</option>
+ 
+                        <option>Others</option>
+ 
+                    </select>
+ 
+                </div>
+ 
+                <button
+
+                class="btn btn-warning w-100">
+ 
+                    Update Bill
+ 
+                </button>
+ 
+            </form>
+ 
+        </div>
+ 
+    </div>
+ 
+</div>
+ 

@@ -1,0 +1,90 @@
+<app-navbar></app-navbar>
+ 
+<div class="container mt-4">
+ 
+    <h2 class="text-center mb-4">
+
+        Manage Bills
+</h2>
+ 
+    <table class="table table-bordered table-hover">
+ 
+        <thead class="table-dark">
+ 
+            <tr>
+ 
+                <th>ID</th>
+<th>Bill Name</th>
+<th>Amount</th>
+<th>Due Date</th>
+<th>Status</th>
+<th>Action</th>
+ 
+            </tr>
+ 
+        </thead>
+ 
+        <tbody>
+ 
+            <tr *ngFor="let bill of bills">
+ 
+                <td>{{bill.id}}</td>
+ 
+                <td>{{bill.billName}}</td>
+ 
+                <td>₹ {{bill.amount}}</td>
+ 
+                <td>{{bill.dueDate}}</td>
+ 
+                <td>
+ 
+                    <span
+
+                    class="badge"
+
+                    [ngClass]="{
+
+                    'bg-success': bill.status=='Paid',
+
+                    'bg-warning': bill.status=='Pending'
+
+                    }">
+ 
+                    {{bill.status}}
+ 
+                    </span>
+ 
+                </td>
+ 
+                <td>
+ 
+                    <button
+
+                    class="btn btn-primary btn-sm me-2"
+
+                    (click)="editBill(bill.id)">
+ 
+                    Edit
+ 
+                    </button>
+ 
+                    <button
+
+                    class="btn btn-danger btn-sm"
+
+                    (click)="deleteBill(bill.id)">
+ 
+                    Delete
+ 
+                    </button>
+ 
+                </td>
+ 
+            </tr>
+ 
+        </tbody>
+ 
+    </table>
+ 
+</div>
+ 

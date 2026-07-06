@@ -1,0 +1,91 @@
+<div class="container">
+
+    <div class="login-card">
+
+        <h2>PayPilot Login</h2>
+
+        <form [formGroup]="loginForm" (ngSubmit)="login()">
+
+            <div class="form-group">
+
+                <label>Username</label>
+
+                <input
+                    type="text"
+                    formControlName="username"
+                    class="form-control">
+
+                <small
+                    *ngIf="loginForm.controls['username'].invalid &&
+                    loginForm.controls['username'].touched">
+
+                    Username is required
+
+                </small>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Password</label>
+
+                <input
+                    type="password"
+                    formControlName="password"
+                    class="form-control">
+
+                <small
+                    *ngIf="loginForm.controls['password'].invalid &&
+                    loginForm.controls['password'].touched">
+
+                    Password is required
+
+                </small>
+
+            </div>
+
+            <div class="form-group recaptcha-group">
+
+                <re-captcha
+                    formControlName="recaptcha"
+                    (resolved)="onRecaptchaResolved($event)"
+                    (errored)="onRecaptchaExpired()">
+                </re-captcha>
+
+                <small
+                    *ngIf="loginForm.controls['recaptcha'].invalid &&
+                    loginForm.controls['recaptcha'].touched">
+
+                    Please verify that you are not a robot
+
+                </small>
+
+            </div>
+
+            <button
+                type="submit"
+                class="btn-login"
+                [disabled]="isSubmitting">
+
+                {{ isSubmitting ? 'Signing in...' : 'Login' }}
+
+            </button>
+
+               <div class="text-center mt-3">
+
+    Don't have an account?
+
+    <a routerLink="/register">
+
+        Register
+
+    </a>
+
+</div>
+
+
+        </form>
+
+    </div>
+
+</div>

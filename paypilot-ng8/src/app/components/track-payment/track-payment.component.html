@@ -1,0 +1,74 @@
+<app-navbar></app-navbar>
+ 
+<div class="container mt-4">
+ 
+    <h2 class="text-center mb-4">
+ 
+        Track Payment Progress
+ 
+    </h2>
+ 
+    <table class="table table-bordered table-hover">
+ 
+        <thead class="table-dark">
+ 
+            <tr>
+ 
+                <th>Payment ID</th>
+ 
+                <th>Bill Name</th>
+ 
+                <th>Amount</th>
+ 
+                <th>Payment Date</th>
+ 
+                <th>Status</th>
+ 
+            </tr>
+ 
+        </thead>
+ 
+        <tbody>
+ 
+            <tr *ngFor="let payment of payments">
+ 
+                <td>{{payment.paymentId}}</td>
+ 
+                <td>{{payment.billName}}</td>
+ 
+                <td>₹ {{payment.amount}}</td>
+ 
+                <td>{{payment.paymentDate}}</td>
+ 
+                <td>
+ 
+                    <span
+
+                    class="badge"
+ 
+                    [ngClass]="{
+ 
+                    'bg-success': payment.status=='Completed',
+ 
+                    'bg-warning text-dark': payment.status=='Scheduled',
+ 
+                    'bg-primary': payment.status=='Processing',
+ 
+                    'bg-danger': payment.status=='Failed'
+ 
+                    }">
+ 
+                    {{payment.status}}
+ 
+                    </span>
+ 
+                </td>
+ 
+            </tr>
+ 
+        </tbody>
+ 
+    </table>
+ 
+</div>
+ 

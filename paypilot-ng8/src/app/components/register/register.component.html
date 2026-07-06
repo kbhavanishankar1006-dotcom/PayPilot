@@ -1,0 +1,148 @@
+<div class="container">
+ 
+    <div class="register-card">
+ 
+        <h2>Create Account</h2>
+ 
+        <form
+
+            [formGroup]="registerForm"
+
+            (ngSubmit)="register()">
+ 
+            <div class="mb-3">
+ 
+                <label>Full Name</label>
+ 
+                <input
+
+                    class="form-control"
+
+                    formControlName="fullName">
+ 
+            </div>
+ 
+            <div class="mb-3">
+ 
+                <label>Username</label>
+ 
+                <input
+
+                    class="form-control"
+
+                    formControlName="username">
+ 
+            </div>
+ 
+            <div class="mb-3">
+ 
+                <label>Email</label>
+ 
+                <input
+
+                    type="email"
+
+                    class="form-control"
+
+                    formControlName="email">
+ 
+            </div>
+ 
+            <div class="mb-3">
+
+                <label>Mobile</label>
+
+                <input
+
+                    class="form-control"
+
+                    formControlName="mobile">
+
+            </div>
+
+            <div class="mb-3">
+
+                <label>Address</label>
+
+                <input
+
+                    class="form-control"
+
+                    formControlName="address">
+
+            </div>
+
+            <div class="mb-3">
+ 
+                <label>Password</label>
+ 
+                <input
+
+                    type="password"
+
+                    class="form-control"
+
+                    formControlName="password">
+ 
+            </div>
+ 
+            <div class="mb-3">
+ 
+                <label>Confirm Password</label>
+ 
+                <input
+
+                    type="password"
+
+                    class="form-control"
+
+                    formControlName="confirmPassword">
+ 
+            </div>
+ 
+            <div class="mb-3 recaptcha-group">
+
+                <re-captcha
+                    formControlName="recaptcha"
+                    (resolved)="onRecaptchaResolved($event)"
+                    (errored)="onRecaptchaExpired()">
+                </re-captcha>
+
+                <small
+                    *ngIf="registerForm.controls['recaptcha'].invalid &&
+                    registerForm.controls['recaptcha'].touched">
+
+                    Please verify that you are not a robot
+
+                </small>
+
+            </div>
+
+            <button
+
+                [disabled]="isSubmitting"
+
+                class="btn btn-success w-100">
+ 
+                {{ isSubmitting ? 'Creating account...' : 'Register' }}
+ 
+            </button>
+ 
+            <div class="text-center mt-3">
+ 
+                Already have an account?
+ 
+                <a routerLink="/login">
+ 
+                    Login
+ 
+                </a>
+ 
+            </div>
+ 
+        </form>
+ 
+    </div>
+ 
+</div>
+ 

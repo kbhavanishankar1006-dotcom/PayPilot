@@ -1,0 +1,36 @@
+.dashboard-card{
+ 
+    margin-bottom:20px;
+ 
+    border-radius:12px;
+ 
+    transition:.3s;
+ 
+    cursor:pointer;
+ 
+}
+ 
+.dashboard-card:hover{
+ 
+    transform:scale(1.05);
+ 
+}
+ 
+.card-body{
+ 
+    text-align:center;
+ 
+}
+ 
+h2{
+ 
+    font-weight:bold;
+ 
+}
+ 
+p{
+ 
+    font-size:18px;
+ 
+}
+ 

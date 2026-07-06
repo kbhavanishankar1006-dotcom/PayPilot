@@ -1,0 +1,38 @@
+.card {
+ 
+    max-width: 700px;
+ 
+    margin: auto;
+ 
+    border-radius: 12px;
+ 
+}
+ 
+.card-header {
+ 
+    font-size: 22px;
+ 
+    font-weight: bold;
+ 
+}
+ 
+.form-control {
+ 
+    height: 45px;
+ 
+}
+ 
+textarea.form-control {
+ 
+    height: auto;
+ 
+}
+ 
+button {
+ 
+    height: 45px;
+ 
+    font-size: 18px;
+ 
+}
+ 

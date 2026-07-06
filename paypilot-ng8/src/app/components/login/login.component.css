@@ -1,0 +1,99 @@
+body{
+ 
+    background:#f4f6f9;
+ 
+}
+ 
+.container{
+ 
+    display:flex;
+ 
+    justify-content:center;
+ 
+    align-items:center;
+ 
+    height:100vh;
+ 
+}
+ 
+.login-card{
+ 
+    width:380px;
+ 
+    background:white;
+ 
+    padding:30px;
+ 
+    border-radius:10px;
+ 
+    box-shadow:0 0 15px rgba(0,0,0,.2);
+ 
+}
+ 
+h2{
+ 
+    text-align:center;
+ 
+    margin-bottom:20px;
+ 
+    color:#0d6efd;
+ 
+}
+ 
+.form-group{
+ 
+    margin-bottom:15px;
+ 
+}
+ 
+label{
+ 
+    font-weight:bold;
+ 
+}
+ 
+.form-control{
+ 
+    width:100%;
+ 
+    padding:10px;
+ 
+    border:1px solid #ccc;
+ 
+    border-radius:5px;
+ 
+}
+ 
+small{
+ 
+    color:red;
+ 
+}
+ 
+.btn-login{
+ 
+    width:100%;
+ 
+    padding:10px;
+ 
+    background:#0d6efd;
+ 
+    color:white;
+ 
+    border:none;
+ 
+    border-radius:5px;
+ 
+    cursor:pointer;
+ 
+}
+ 
+.btn-login:hover{
+ 
+    background:#0b5ed7;
+ 
+}
+ 
+.recaptcha-group {
+  margin: 16px 0;
+}
